@@ -1,6 +1,6 @@
-* This is a parts list for our Ghost Project. 
+ This is a parts list for our Ghost Project. 
 
-* Material to buy: 
+ Material to buy: 
 *  Qty-  3D printer filament
 *  Qty- 2 Servos 
 *  Qty:2 Super glue/epoxy: https://www.amazon.com/dp/B01MG659BY/ref=twister_B01M6AHHR1?_encoding=UTF8&th=1
