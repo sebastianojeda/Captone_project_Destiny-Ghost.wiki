@@ -6,6 +6,7 @@ The materials that we used for the eyeball, were:
 * Servos 
 
 Here are some pictures of our work:
+
 ![](https://goo.gl/photos/5n4WoPWF2HTRBoNh9)
 
 ![](https://goo.gl/photos/fXy6NDRz2j3Jc3Xz8)
