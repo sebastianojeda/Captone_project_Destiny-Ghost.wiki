@@ -8,4 +8,4 @@ After I complete the speaker, I will start working on the LED Light ring.
 
 Here are some pictures of our current circuitry:
 
-(https://photos.google.com/photo/AF1QipNcrjixVSCtOtdgXwVfswfzDEQZj8ApabfewKwL)
+![](https://photos.google.com/photo/AF1QipNcrjixVSCtOtdgXwVfswfzDEQZj8ApabfewKwL)[]!
